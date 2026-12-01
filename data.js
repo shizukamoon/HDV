@@ -1,5 +1,185 @@
 const movieData = [
 	{
+        title: "FC2-PPV-5015048",
+        code: "Uncensored",
+        model:	"Serika-chan",
+        studio: "Fc2ppv",
+        region: "Japan",
+        releaseDate: "2026-11-27",
+        duration: "01:31:56",
+		water: 0,
+		recomended: true,
+        imgurl: "img/japan/01/fc2ppv/5015048.webp",
+        vidurl: "",
+        bio: "【無修正】カメラも破壊の限界突破～まさに令和の潮吹きクイーン！！ 現モデルプロダクション所属の有名なIカップ〇〇とホテルで密会～当然、エンドレスセックス＆潮吹き！！",
+        tags: ["Uncensored", "Creampie", "Big Tits"],
+		downloads: [
+            { label: "Original", url: "https://adult.contents.fc2.com/article/5015048/", bgHex: "#1a1a2e", textHex: "#ffffff" },
+            { label: "Ppvdatabank", url: "https://ppvdatabank.com/article/5015048/", bgHex: "#0ca5e2", textHex: "#ffffff" },
+            { label: "123av", url: "https://123av.com/en/v/fc2-ppv-5015048", bgHex: "#e94560", textHex: "#ffffff" },
+            { label: "Javfc2", url: "https://javfc2.xyz/watch/Fc2ppv-5015048.html", bgHex: "#14f557", textHex: "#ffffff" },
+            { label: "Supjav", url: "https://supjav.com/476004.html", bgHex: "#e94560", textHex: "#ffffff" }
+        ],
+        comments: [
+            { user: "Dax", text: "", date: "now" }
+		]
+    },
+	{
+        title: "FC2-PPV-4583670",
+        code: "Uncensored",
+        model:	"Natural F-cup Kurumi-chan",
+        studio: "Fc2ppv",
+        region: "Japan",
+        releaseDate: "2024-12-06",
+        duration: "01:02:19",
+		water: 2,
+		recomended: true,
+        imgurl: "img/japan/01/fc2ppv/4583670.webp",
+        vidurl: "",
+        bio: "3日間！70%OFF【初撮り】【顔出し】万人受け必至のアイドルックス。100点満点の美裸体に天然F乳。透明感、あどけなさ全開の箱入りむ..す..め..を生チンポで性教育します！",
+        tags: ["Uncensored", "Creampie", "Small Tits", "Real Sperm Pussy Filled"],
+		downloads: [
+            { label: "Original", url: "https://adult.contents.fc2.com/article/4583670/", bgHex: "#1a1a2e", textHex: "#ffffff" },
+            { label: "Ppvdatabank", url: "https://ppvdatabank.com/article/4583670/", bgHex: "#0ca5e2", textHex: "#ffffff" },
+            { label: "7mmtv", url: "https://7mmtv.sx/en/uncensored_content/52048/fc2-ppv-4583670.html", bgHex: "#1a1a2e", textHex: "#e94560" },
+            { label: "123av", url: "https://123av.com/en/v/fc2-ppv-4583670", bgHex: "#e94560", textHex: "#ffffff" },
+            { label: "Javfc2", url: "https://javfc2.xyz/watch/Fc2ppv-4583670.html", bgHex: "#14f557", textHex: "#ffffff" },
+            { label: "Supjav", url: "https://supjav.com/313004.html", bgHex: "#e94560", textHex: "#ffffff" }
+        ],
+        comments: [
+            { user: "Dax", text: "", date: "now" }
+		]
+    },
+	{
+        title: "FC2-PPV-3292343",
+        code: "Uncensored",
+        model:	"Himari Asada",
+        studio: "Fc2ppv",
+        region: "Japan",
+        releaseDate: "2023-05-03",
+        duration: "01:02:15",
+		water: 3,
+		recomended: true,
+        imgurl: "img/japan/01/fc2ppv/3292343.webp",
+        vidurl: "",
+        bio: "【限定公開】Gカップ美巨乳のS級女優、デビュー前の未公開映像を流出。業界圧力によって永久凍結されたプレミア作品を特典映像に収録。",
+        tags: ["Uncensored", "Creampie", "Big Tits"],
+		downloads: [
+            { label: "Original", url: "https://adult.contents.fc2.com/article/3292343/", bgHex: "#1a1a2e", textHex: "#ffffff" },
+            { label: "Ppvdatabank", url: "https://ppvdatabank.com/article/3292343/", bgHex: "#0ca5e2", textHex: "#ffffff" },
+            { label: "7mmtv", url: "https://7mmtv.sx/en/uncensored_content/42757/fc2-ppv-3292343.html", bgHex: "#1a1a2e", textHex: "#e94560" },
+            { label: "123av", url: "https://123av.com/en/v/fc2-ppv-3292343", bgHex: "#e94560", textHex: "#ffffff" },
+            { label: "Javfc2", url: "https://javfc2.xyz/watch/Fc2ppv-3292343.html", bgHex: "#14f557", textHex: "#ffffff" }
+        ],
+        comments: [
+            { user: "Dax", text: "", date: "now" }
+		]
+    },
+	{
+        title: "FC2-PPV-4519169",
+        code: "Uncensored",
+        model:	"",
+        studio: "Fc2ppv",
+        region: "Japan",
+        releaseDate: "2024-08-17",
+        duration: "01:17:46",
+		water: 1,
+		recomended: true,
+        imgurl: "img/japan/01/fc2ppv/4519169.webp",
+        vidurl: "",
+        bio: "【初撮り】AVで自分を慰める、恥ずかしがり屋な美乳。人生２本目のチンポで初めての中出し体験。",
+        tags: ["Uncensored", "Creampie", "Big Tits", "Real Sperm Pussy Filled"],
+		downloads: [
+            { label: "Original", url: "https://adult.contents.fc2.com/article/4519169/", bgHex: "#1a1a2e", textHex: "#ffffff" },
+            { label: "Ppvdatabank", url: "https://ppvdatabank.com/article/4519169/", bgHex: "#0ca5e2", textHex: "#ffffff" },
+            { label: "7mmtv", url: "http://7mmtv.sx/ja/uncensored_content/49787/fc2-ppv-4519169.html", bgHex: "#1a1a2e", textHex: "#e94560" },
+            { label: "123av", url: "https://123av.com/en/v/fc2-ppv-4519169", bgHex: "#e94560", textHex: "#ffffff" },
+            { label: "Javfc2", url: "https://javfc2.xyz/watch/Fc2ppv-4519169.html", bgHex: "#14f557", textHex: "#ffffff" },
+            { label: "Supjav", url: "https://supjav.com/290751.html", bgHex: "#e94560", textHex: "#ffffff" }
+        ],
+        comments: [
+            { user: "Dax", text: "", date: "now" }
+		]
+    },
+	{
+        title: "FC2-PPV-3175924",
+        code: "Uncensored",
+        model:	"Asuka-chan",
+        studio: "Fc2ppv",
+        region: "Japan",
+        releaseDate: "2023-01-07",
+        duration: "01:04:59",
+		water: 1,
+		recomended: true,
+        imgurl: "img/japan/01/fc2ppv/3175924.webp",
+        vidurl: "",
+        bio: "人生二回目のハメ撮りもここで。学年一の美●女の私服姿は大人っぽくやっぱり№1でした！",
+        tags: ["Uncensored", "Creampie", "Big Tits"],
+		downloads: [
+            { label: "Original", url: "https://adult.contents.fc2.com/article/3175924/", bgHex: "#1a1a2e", textHex: "#ffffff" },
+            { label: "Ppvdatabank", url: "https://ppvdatabank.com/article/3175924/", bgHex: "#0ca5e2", textHex: "#ffffff" },
+            { label: "7mmtv", url: "https://7mmtv.sx/en/uncensored_content/41086/fc2-ppv-3175924.html", bgHex: "#1a1a2e", textHex: "#e94560" },
+            { label: "123av", url: "https://123av.com/en/v/fc2-ppv-3175924", bgHex: "#e94560", textHex: "#ffffff" },
+            { label: "Javfc2", url: "https://javfc2.xyz/watch/Fc2ppv-3175924.html", bgHex: "#14f557", textHex: "#ffffff" },
+            { label: "Supjav", url: "https://supjav.com/197101.html", bgHex: "#e94560", textHex: "#ffffff" }
+        ],
+        comments: [
+            { user: "Dax", text: "", date: "now" }
+		]
+    },
+	{
+        title: "FC2-PPV-3061625",
+        code: "Uncensored",
+        model:	"Asuka-chan",
+        studio: "Fc2ppv",
+        region: "Japan",
+        releaseDate: "2022-07-30",
+        duration: "01:22:54",
+		water: 1,
+		recomended: true,
+        imgurl: "img/japan/01/fc2ppv/3061625.webp",
+        vidurl: "",
+        bio: "人生初めてのハメ撮り。そして中出し。学年一の美●女が覆面男の精子に汚される瞬間！",
+        tags: ["Uncensored", "Creampie", "Big Tits"],
+		downloads: [
+            { label: "Original", url: "https://adult.contents.fc2.com/article/3061625/", bgHex: "#1a1a2e", textHex: "#ffffff" },
+            { label: "Ppvdatabank", url: "https://ppvdatabank.com/article/3061625/", bgHex: "#0ca5e2", textHex: "#ffffff" },
+            { label: "7mmtv", url: "https://7mmtv.sx/en/uncensored_content/38249/fc2-ppv-3061625.html", bgHex: "#1a1a2e", textHex: "#e94560" },
+            { label: "123av", url: "https://123av.com/en/v/fc2-ppv-3061625", bgHex: "#e94560", textHex: "#ffffff" },
+            { label: "Javfc2", url: "https://javfc2.xyz/watch/Fc2ppv-3061625.html", bgHex: "#14f557", textHex: "#ffffff" },
+            { label: "Supjav", url: "https://supjav.com/171052.html", bgHex: "#e94560", textHex: "#ffffff" }
+        ],
+        comments: [
+            { user: "Dax", text: "", date: "now" }
+		]
+    },
+	{
+        title: "FC2-PPV-2763672",
+        code: "Uncensored",
+        model:	"Asuka",
+        studio: "Fc2ppv",
+        region: "Japan",
+        releaseDate: "2022-03-30",
+        duration: "01:48:02",
+		water: 1,
+		recomended: true,
+        imgurl: "img/japan/01/fc2ppv/2763672.webp",
+        vidurl: "",
+        bio: "国民的アイドル出身のS級クラス美少女再び。圧倒的な透明感、色白スレンダーの身体に無我夢中で中出し。奇跡は二度起きた！",
+        tags: ["Uncensored", "Creampie", "Small Tits"],
+		downloads: [
+            { label: "Original", url: "https://adult.contents.fc2.com/article/2763672/", bgHex: "#1a1a2e", textHex: "#ffffff" },
+            { label: "Ppvdatabank", url: "https://ppvdatabank.com/article/2763672/", bgHex: "#0ca5e2", textHex: "#ffffff" },
+            { label: "7mmtv", url: "https://7mmtv.sx/en/uncensored_content/36095/fc2-ppv-2763672.html", bgHex: "#1a1a2e", textHex: "#e94560" },
+            { label: "123av", url: "https://123av.com/en/v/fc2-ppv-2763672", bgHex: "#e94560", textHex: "#ffffff" },
+            { label: "Javfc2", url: "https://javfc2.xyz/watch/Fc2ppv-2763672.html", bgHex: "#14f557", textHex: "#ffffff" },
+            { label: "Supjav", url: "https://supjav.com/148050.html", bgHex: "#e94560", textHex: "#ffffff" }
+        ],
+        comments: [
+            { user: "Dax", text: "", date: "now" }
+		]
+    },
+	{
         title: "FC2-PPV-5014413",
         code: "Uncensored",
         model:	"",
@@ -37,7 +217,7 @@ const movieData = [
         imgurl: "img/japan/01/fc2ppv/5013090.webp",
         vidurl: "",
         bio: "【無】八頭身爆乳変態美女と潮吹き対決！「男性のこんなに大量の潮吹き見た事ない！」っとビックリしながらも顔面でしっかり受け止め髪までビショビショ…、顔射ゴックン中だし四発※特典高画質",
-        tags: ["Uncensored", "Creampie", "Big Tits", "Real Sperm Pussy Filled"],
+        tags: ["Uncensored", "Creampie", "Big Tits"],
 		downloads: [
             { label: "Original", url: "https://adult.contents.fc2.com/article/5013090/", bgHex: "#1a1a2e", textHex: "#ffffff" },
             { label: "Ppvdatabank", url: "https://ppvdatabank.com/article/5013090/", bgHex: "#0ca5e2", textHex: "#ffffff" },
@@ -297,6 +477,7 @@ const movieData = [
         releaseDate: "2026-10-06",
         duration: "01:11:02",
 		water: 0,
+		recomended: true,
         imgurl: "img/japan/02/moonforce/mfcs-227.webp",
         vidurl: "https://sample.mgstage.com/sample/doc/mfcs/227/mfcs-227_20260917T190002.mp4",
         bio: "いつき",
@@ -319,7 +500,7 @@ const movieData = [
         region: "Japan",
         releaseDate: "2026-09-04",
         duration: "02:16:25",
-		water: 1,
+		water: 0,
 		recomended: true,
         imgurl: "img/japan/02/prestige/abf379.webp",
         vidurl: "https://tencc3001.dmm.co.jp/pv/Ny1_RQwiNj60_F61pK2jbKBj5QWZDwINSIyEgl8Cb2P-BZZUCLczygchYWqu4E/118abf379mhb.mp4",
@@ -415,6 +596,7 @@ const movieData = [
         releaseDate: "2026-10-30",
         duration: "02:00:23",
 		water: 0,
+		recomended: true,
         imgurl: "img/japan/02/more/dsam00017.webp",
         vidurl: "https://cc3001.dmm.co.jp/pv/MjEERwQlKvM2WAICWcUCEi2npqvVMHjbgUPJDkA_0yVTEI7bpMRwu2n2-yP3Gs/dsam00017mhb.mp4",
         bio: "社長の愛人秘書。金を持て余したセレブ美女は下品なSEXを欲しがっている。 セフレ密会ハメ撮り 小島さん",
@@ -461,6 +643,7 @@ const movieData = [
         releaseDate: "2025-12-16",
         duration: "03:38:13",
 		water: 0,
+		recomended: true,
         imgurl: "img/japan/02/moodyz/mida473.webp",
         vidurl: "https://cc3001.dmm.co.jp/pv/THQ9QWsX53t48szM0pH90ujbi6UxM0bb7wMvFD03ZGlhf75PydgHkyFjloBHqE/mida00473mhb.mp4",
         bio: "【永遠にキミだけのありな LAST・新ありなAV引退特別版220分スペシャル！！",
@@ -483,7 +666,7 @@ const movieData = [
         region: "Japan",
         releaseDate: "2026-11-26",
         duration: "26:57",
-		water: 1,
+		water: 0,
 		recomended: true,
         imgurl: "img/japan/01/1pondo/112626_001.webp",
         vidurl: "https://smovie.1pondo.tv/sample/movies/112626_001/480p.mp4",
@@ -792,6 +975,29 @@ const movieData = [
             { label: "Original", url: "https://www.caribbeancom.com/moviepages/022826-001/index.html", bgHex: "#1a1a2e", textHex: "#ffffff" },
             { label: "Hiyopi", url: "https://caribbeancom.hiyopi.com/022826-001/", bgHex: "#e94560", textHex: "#ffffff" },
             { label: "123av", url: "https://123av.com/en/v/caribbeancom-022826-001", bgHex: "#e94560", textHex: "#ffffff" }
+        ],
+        comments: [
+            { user: "Dax", text: "", date: "now" }
+		]
+    },
+	{
+        title: "Caribbeancom-122425-001",
+        code: "Uncensored",
+        model: "希望みりな Mirina Nozomi",
+        studio: "Caribbeancom",
+        region: "Japan",
+        releaseDate: "2025-12-24",
+        duration: "01:01:23",
+		water: 1,
+		recomended: true,
+        imgurl: "img/japan/01/caribbeancom/122425-001.webp",
+        vidurl: "https://smovie.caribbeancom.com/sample/movies/122425-001/480p.mp4",
+        bio: "Debut Vol.105 ~Z世代のふわふわGカップ美巨乳~",
+        tags: ["Uncensored", "Creampie", "Big Tits", "Real Sperm Pussy Filled"],
+		downloads: [
+            { label: "Original", url: "https://www.caribbeancom.com/moviepages/122425-001/index.html", bgHex: "#1a1a2e", textHex: "#ffffff" },
+            { label: "Hiyopi", url: "https://caribbeancom.hiyopi.com/122425-001/", bgHex: "#e94560", textHex: "#ffffff" },
+            { label: "123av", url: "https://123av.com/en/v/caribbeancom-122425-001", bgHex: "#e94560", textHex: "#ffffff" }
         ],
         comments: [
             { user: "Dax", text: "", date: "now" }
