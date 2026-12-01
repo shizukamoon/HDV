@@ -1096,6 +1096,47 @@ const movieData = [
 		]
     },
 	{
+        title: "Jesk Tobrut New Show",
+        code: "Uncensored",
+        model: "Jesk",
+        studio: "",
+        region: "Indonesia",
+        releaseDate: "2026-11-07",
+        duration: "22:22",
+		water: 1,
+        imgurl: "img/indo/04.png",
+        vidurl: "",
+        bio: "",
+        tags: ["Uncensored", "Livecam", "Big Tits"],
+		downloads: [
+            { label: "Eporner", url: "https://www.eporner.com/video-Ni0GBRToMka/jesk-tobrut-new-show/", bgHex: "#e94560", textHex: "#ffffff" }
+        ],
+        comments: [
+            { user: "Dax", text: "", date: "now" }
+		]
+    },
+	{
+        title: "Jesk Kombo Dildo Geter Kacamata Orgasme HOT51",
+        code: "Uncensored",
+        model: "Jesk",
+        studio: "",
+        region: "Indonesia",
+        releaseDate: "2026-11-07",
+        duration: "14:06",
+		water: 1,
+        imgurl: "img/indo/03.webp",
+        vidurl: "",
+        bio: "",
+        tags: ["Uncensored", "Livecam", "Big Tits"],
+		downloads: [
+            { label: "Streamtape", url: "https://streamtape.to/v/oxvG01boQjCJQQM", bgHex: "#1a1a2e", textHex: "#ffffff" },
+            { label: "Bokephub", url: "https://bokephub.com/jesk-kombo-dildo-geter-kacamata-orgasme-hot51", bgHex: "#e94560", textHex: "#ffffff" }
+        ],
+        comments: [
+            { user: "Dax", text: "", date: "now" }
+		]
+    },
+	{
         title: "Pika Live Sex",
         code: "Uncensored",
         model: "",
@@ -1110,6 +1151,27 @@ const movieData = [
         tags: ["Uncensored", "Cumshot", "Big Tits"],
 		downloads: [
             { label: "Indoav", url: "https://www.indoav.com/video/pika-live-ngewe", bgHex: "#e94560", textHex: "#ffffff" }
+        ],
+        comments: [
+            { user: "Dax", text: "", date: "now" }
+		]
+    },
+	{
+        title: "Jesk Kacamata Tobrut New Host Siap Menantang HOT51",
+        code: "Uncensored",
+        model: "Jesk",
+        studio: "",
+        region: "Indonesia",
+        releaseDate: "2026-11-07",
+        duration: "24:32",
+		water: 1,
+        imgurl: "img/indo/02.webp",
+        vidurl: "",
+        bio: "",
+        tags: ["Uncensored", "Livecam", "Big Tits"],
+		downloads: [
+            { label: "Streamtape", url: "https://streamtape.to/v/wDLpJQzqO8S6L9", bgHex: "#1a1a2e", textHex: "#ffffff" },
+            { label: "Bokephub", url: "https://bokephub.com/jesk-kacamata-tobrut-new-host-siap-menantang-hot51", bgHex: "#e94560", textHex: "#ffffff" }
         ],
         comments: [
             { user: "Dax", text: "", date: "now" }
