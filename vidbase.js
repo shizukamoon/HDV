@@ -1,5 +1,28 @@
 const vidbase = [
     {
+        title: "[Explicit Live Chat] An SSS-tier beauty, wrapped in a yellow bath towel, heads to the bathroom, washes her body, and then moans while masturbating with a dildo! Everything is completely exposed—she’s fully shaved! She has a fantastic figure and beautiful breasts (estimated D-cup)!",
+        bio: "【丸見えエロチャット】黄色バスタオルに身を包みバスルームへ行き洗体後ディルドオナで喘ぐＳＳＳ級美人女子！パイパン丸見えだ！良スタイル◎推定Ｄカップ美乳◎",
+        release: "2026-12-03",
+        category: "Full Uncensored",
+        tags: ["Stripchat", "Beauty Pussy", "Nice Breast", "Lovely"],
+        duration: "58:04",
+        country: "Japan",
+        models: [""],
+        imgurl: "img/japan/03/2026/momoiro-2026-12-03_4.jpg",
+        vidurl: "https://streamtape.com/e/06dDZY4bAKUbjjD/4291_J",
+		star: true,
+		watch: 1,
+		screenshots: [
+            "img/japan/03/2026/momoiro-2026-12-03_4 (1).png",
+            "img/japan/03/2026/momoiro-2026-12-03_4 (2).png",
+            "img/japan/03/2026/momoiro-2026-12-03_4 (3).png"
+        ],
+        links: [
+            { class: "btn-dark", label: "momoiroadult", url: "https://momoiroadult.com/archives/134562" },
+            { class: "btn-blue", label: "streamtape", url: "https://streamtape.com/v/06dDZY4bAKUbjjD/4291_J" }
+        ]
+    },
+    {
         title: "[Completely Exposed Erotic Chat] Sailor Uniform Cosplay Black-Brown Hair Twin Tails SSS-Class Stunning Girl Erotic Chat! Close-up of Shaved Pubic Hair Naked M-Shaped Toy! Continues in the second half with clothes half off again! High Definition ◎ Horizontal Screen ◎",
         bio: "【丸見えエロチャット】セーラー服コス黒茶髪ツインテＳＳＳ級スタイル抜群女子エロチャ！接写パイパン裸Ｍ字おもちゃ！続き後半再び服半脱ぎで！高精細◎横画面◎",
         release: "2026-11-01",
